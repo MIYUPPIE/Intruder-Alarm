@@ -1,0 +1,4 @@
+# Development / test dependencies. The gate tests in tests/ only need pytest;
+# they do not import opencv, dlib or the network, so they run in well under a
+# second without the runtime requirements installed.
+pytest

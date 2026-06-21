@@ -1,0 +1,28 @@
+# --- Secrets ---
+# WiFi credentials live in firmware/intruder_alarm/secrets.h (copied from
+# secrets.example.h). Never commit them.
+secrets.h
+.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Project output ---
+snapshots/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

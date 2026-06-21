@@ -1,0 +1,12 @@
+[project]
+name = "intruder-alarm"
+version = "1.0.0"
+description = "ESP32-CAM intruder alarm with face recognition"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

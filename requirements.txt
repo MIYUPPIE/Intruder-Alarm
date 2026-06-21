@@ -1,0 +1,7 @@
+# Runtime dependencies for the Python face-recognition client.
+# face_recognition pulls in dlib, which needs cmake and a C++ toolchain to build.
+# See the README "Installation" section if dlib fails to install.
+numpy
+opencv-python
+face_recognition
+requests
